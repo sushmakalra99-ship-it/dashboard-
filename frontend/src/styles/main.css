@@ -1,0 +1,237 @@
+/* -------------------------------------------------
+   THEME COLOR VARIABLES
+------------------------------------------------- */
+:root {
+  --bg-body: #f8f9fb;
+  --bg-card: #ffffff;
+  --bg-sidebar: #f2f4f8;
+  --bg-navbar: #ffffff;
+
+  --text-main: #111827;
+  --text-muted: #6b7280;
+
+  --border-color: #e2e8f0;
+
+  --accent: #3f51b5;
+  --accent-hover: #5c6bc0;
+}
+
+body.dark-mode {
+  --bg-body: #0f172a;
+  --bg-card: #1e293b;
+  --bg-sidebar: #1e293b;
+  --bg-navbar: #1e293b;
+
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+
+  --border-color: #334155;
+
+  --accent: #60a5fa;
+  --accent-hover: #93c5fd;
+}
+
+/* -------------------------------------------------
+   GLOBAL PAGE STYLES
+------------------------------------------------- */
+
+body {
+  background-color: var(--bg-body) !important;
+  color: var(--text-main) !important;
+  min-height: 100vh;
+}
+
+/* -------------------------------------------------
+   NAVBAR
+------------------------------------------------- */
+.navbar {
+  background-color: var(--bg-navbar) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+  color: var(--text-main) !important;
+}
+
+.navbar .navbar-brand,
+.navbar a,
+.navbar button {
+  color: var(--text-main) !important;
+}
+
+/* Avatar */
+.navbar-avatar {
+  background-color: var(--accent) !important;
+  color: #ffffff !important;
+}
+
+/* -------------------------------------------------
+   SIDEBAR
+------------------------------------------------- */
+.sidebar {
+  background-color: var(--bg-sidebar) !important;
+  border-right: 1px solid var(--border-color) !important;
+}
+
+.sidebar .sidebar-link {
+  color: var(--text-main) !important;
+  padding: 8px 14px;
+  border-radius: 8px;
+  display: block;
+}
+
+.sidebar .sidebar-link.active,
+.sidebar .sidebar-link:hover {
+  background-color: var(--accent) !important;
+  color: #ffffff !important;
+}
+
+/* -------------------------------------------------
+   SIDEBAR BOX LINKS (same as quick-link-box)
+------------------------------------------------- */
+.sidebar-link-box {
+  display: block;
+  padding: 10px 14px;
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  margin-bottom: 10px;
+  color: var(--text-main) !important;
+  font-weight: 600;
+  background-color: transparent;
+  transition: background-color 0.25s, color 0.25s, border 0.25s;
+}
+
+.sidebar-link-box:hover {
+  background-color: var(--accent-hover);
+  color: #ffffff !important;
+}
+
+.sidebar-link-box.active-box {
+  background-color: var(--accent);
+  color: #ffffff !important;
+  border-color: var(--accent-hover);
+}
+
+/* -------------------------------------------------
+   CARDS
+------------------------------------------------- */
+.card {
+  background-color: var(--bg-card) !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-main) !important;
+  border-radius: 12px !important;
+}
+
+.card h5,
+.card h6,
+.card p {
+  color: var(--text-main) !important;
+}
+
+.card .text-muted {
+  color: var(--text-muted) !important;
+}
+
+/* -------------------------------------------------
+   QUICK LINK BOXES
+------------------------------------------------- */
+.quick-link-box {
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 600;
+  color: var(--text-main);
+  background-color: transparent;
+}
+
+.quick-link-box:hover {
+  background-color: var(--accent-hover);
+  color: white !important;
+}
+
+/* -------------------------------------------------
+   BREADCRUMBS
+------------------------------------------------- */
+.breadcrumb {
+  --bs-breadcrumb-divider-color: var(--text-muted);
+}
+
+.breadcrumb-item,
+.breadcrumb-item.active {
+  color: var(--text-muted) !important;
+}
+
+/* -------------------------------------------------
+   BUTTONS (Theme Switch, Search)
+------------------------------------------------- */
+.btn-outline-secondary {
+  border-color: var(--border-color) !important;
+  color: var(--text-main) !important;
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--accent-hover) !important;
+  color: white !important;
+}
+
+/* Input/search box */
+.form-control {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-main) !important;
+}
+
+/* -------------------------------------------------
+   TRANSITIONS (smooth theme change)
+------------------------------------------------- */
+body,
+.card,
+.sidebar,
+.navbar,
+.quick-link-box {
+  transition: background-color 0.3s, color 0.3s, border 0.3s;
+}
+
+/* -----------------------------------------------------------
+   Modern Sidebar Styling (Light + Dark)
+----------------------------------------------------------- */
+
+.sidebar {
+  width: 250px;
+}
+
+.sidebar-item {
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.25s, padding-left 0.2s;
+}
+
+.sidebar-item svg {
+  stroke: var(--text-muted);
+  transition: stroke 0.25s;
+}
+
+.sidebar-item:hover {
+  background-color: var(--accent-hover);
+  color: #fff;
+  padding-left: 18px;
+}
+
+.sidebar-item:hover svg {
+  stroke: #fff;
+}
+
+/* ACTIVE (Apple-style left highlight) */
+.sidebar-item.active {
+  background-color: var(--accent);
+  color: #fff;
+  padding-left: 18px;
+  border-left: 4px solid var(--accent-hover);
+}
+
+.sidebar-item.active svg {
+  stroke: #fff;
+}
